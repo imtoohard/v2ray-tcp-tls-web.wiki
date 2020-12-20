@@ -1,0 +1,21 @@
+## V2Ray TCP+TLS+Web , V2Ray WSS+CDN , Trojan-Go 三合一脚本
+```sh
+bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/master/install.sh) && v2script
+```
+## 特色
++ **支持的配置 ( 可共存 )**
+  + V2Ray TCP+TLS+Web
+  + V2Ray WSS+Web+CDN
+  + Trojan-Go
++ **默认采用** [**Domain Socket**](https://guide.v2fly.org/advanced/tcp_tls_shunt_proxy.html#domain-socket)
++ **自动更新 TLS 证书**
++ **自动更新 geoip.dat, geosite.dat**
++ **自动校正 VPS 时间**
++ **设置**[**电报代理**](./电报代理) **( 带 TLS 混淆 )**
++ **生成全客户端订阅链接**
++ **集成常用 VPS 指令**
+   + 开启 swap、安装 TCP 加速内核、测速脚本、卸载阿里云盾
+
+## 支持系统
++ Debian 9+
++ Ubuntu 16+
